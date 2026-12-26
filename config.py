@@ -1,0 +1,6 @@
+APP_TITLE = "News Article Text Summarization"
+APP_SUBTITLE = "Enterprise NLP, Transformers (BART) & Multilingual Intelligence Studio"
+DEVELOPER_NAME = "Rinku Maurya"
+MODEL_NAME = "facebook/bart-large-cnn"
+DB_PATH = "database/news_summarizer.db"
+OUTPUT_DIR = "outputs/summaries"
